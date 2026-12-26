@@ -184,5 +184,101 @@
     "careerHost": "www.rubrik.com",
     "careerPath": "/company/careers/departments/job.8161018",
     "evidence": "https://www.rubrik.com/company/careers/departments/job.8161018?gh_jid=8161018"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "razorpaysoftwareprivatelimited",
+    "name": "Razorpay",
+    "evidence": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "inmobi",
+    "name": "InMobi",
+    "evidence": "https://job-boards.greenhouse.io/inmobi"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "zscaler",
+    "name": "Zscaler",
+    "evidence": "https://job-boards.greenhouse.io/zscaler"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "celonis",
+    "name": "Celonis",
+    "evidence": "https://job-boards.greenhouse.io/celonis"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "6sense",
+    "name": "6sense",
+    "evidence": "https://job-boards.greenhouse.io/6sense"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "sigmoid",
+    "name": "Sigmoid",
+    "evidence": "https://job-boards.greenhouse.io/sigmoid"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "quince",
+    "name": "Quince",
+    "evidence": "https://job-boards.greenhouse.io/quince"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "scopely",
+    "name": "Scopely",
+    "evidence": "https://job-boards.greenhouse.io/scopely"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "legion",
+    "name": "Legion",
+    "evidence": "https://job-boards.greenhouse.io/legion"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "superapp",
+    "name": "SuperApp",
+    "evidence": "https://job-boards.greenhouse.io/superapp"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "arianetworksinc",
+    "name": "Aria Networks",
+    "evidence": "https://job-boards.greenhouse.io/arianetworksinc"
+  },
+  {
+    "provider": "greenhouse",
+    "board": "blackduck",
+    "name": "Black Duck",
+    "evidence": "https://job-boards.greenhouse.io/blackduck"
+  },
+  {
+    "provider": "lever",
+    "board": "meesho",
+    "name": "Meesho",
+    "evidence": "https://jobs.lever.co/meesho"
+  },
+  {
+    "provider": "lever",
+    "board": "cred",
+    "name": "CRED",
+    "evidence": "https://jobs.lever.co/cred"
+  },
+  {
+    "provider": "lever",
+    "board": "mindtickle",
+    "name": "Mindtickle",
+    "evidence": "https://jobs.lever.co/mindtickle"
+  },
+  {
+    "provider": "ashby",
+    "board": "glomo",
+    "name": "Glomo",
+    "evidence": "https://jobs.ashbyhq.com/glomo"
   }
 ]
